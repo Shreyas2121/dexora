@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+.vitepress/cache/
+.vitepress/dist/
+
+.env
+.env.*
+!.env.example
+
+pnpm-debug.log*
+npm-debug.log*

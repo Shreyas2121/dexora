@@ -1,0 +1,320 @@
+Instructions
+Build an open-source AI Agent SDK from scratch using TypeScript or JavaScript. Give the SDK an original name inspired by your name or identity.
+
+You may decide how developers use it through classes, functions, configuration objects, builders, plugins, or any other clean API design. The SDK must be written by you in raw TypeScript or JavaScript. You may use model APIs, validation libraries, and utilities, but the core agent behavior must not be provided by another agent framework.
+
+Instructions
+Your SDK must allow a developer to:
+
+Define an agent
+
+Provide instructions and a model
+
+Add tools
+
+Run an agent loop
+
+Receive a final result
+
+Handle failures safely
+
+1. Agent Runtime
+Build your own agent loop that:
+
+Accepts user input
+Sends context and instructions to an LLM
+Detects tool calls
+Executes tools
+Sends tool results back to the model
+Continues until a final answer is produced
+Stops when limits are reached
+2. Tools
+Developers should be able to define custom tools with:
+
+name, description
+
+input schema, execution function
+
+typed result, error handling
+
+Support input validation and asynchronous tools.
+
+3. Agent Capabilities
+Implement as many meaningful capabilities as possible.
+
+Possible capabilities include:
+
+multi-agent handoffs
+
+input, output guardrails
+
+tool guardrails
+
+memory, sessions
+
+structured outputs
+
+streaming, retries
+
+model provider abstraction
+
+model fallback
+
+Marks will depend on how many useful capabilities work correctly, not how many configuration fields exist.
+
+4. Memory and Sessions
+Support multi-turn conversations.
+
+You may use:
+
+in-memory storage, files
+
+SQLite, Redis
+
+another database
+
+custom storage adapters
+
+The SDK should clearly separate:
+
+agent configuration
+
+current run state
+
+persistent session state
+
+5. Handoffs
+Allow one agent to delegate or transfer a task to another agent.
+
+The handoff should:
+
+preserve the required context
+
+identify the new agent
+
+avoid endless handoff loops
+
+appear in logs or traces
+
+6. Guardrails
+Support validation before or after agent execution.
+
+Examples:
+
+reject invalid input, prevent dangerous tool calls
+
+validate structured output, remove sensitive information
+
+require approval for risky actions
+
+7. Structured Output
+Allow developers to define an expected response schema.
+
+The SDK should:
+
+validate the output, return useful validation errors
+
+retry or repair invalid output if supported
+
+preserve TypeScript types where possible
+
+8. Streaming and Events
+Expose useful runtime events such as:
+
+text streamed, tool started
+
+tool completed, handoff started
+
+guardrail triggered
+
+run completed, run failed
+
+You may use async iterators, callbacks, event emitters, or streams.
+
+9. Tracing and Reliability
+Provide traces containing useful run information such as:
+
+run ID, agent name, model calls
+
+tool calls, handoffs, retries
+
+errors, timing, token usage
+
+final output
+
+10. Model Providers
+Avoid tightly coupling the SDK to one model provider.
+
+Create a provider abstraction so developers can add providers such as:
+
+OpenAI
+
+Claude
+
+Gemini
+
+Documentation
+Create and host documentation for your SDK. It should include:
+
+Installation
+
+Quick start, API usage
+
+Tools, Handoffs
+
+Guardrails
+
+Memory and sessions
+
+Structured output, Streaming
+
+Tracing, Error handling
+
+Examples
+
+A developer should be able to use the SDK without reading the source code.
+
+Product & Pitch
+Treat this project like a developer startup applying to Y Combinator. Clearly explain:
+
+Who the SDK is for
+
+What problem it solves
+
+Why it should exist
+
+How it differs from existing SDKs
+
+Why developers should adopt it
+
+Record a video showing your face and demonstrating the product. Post the video publicly on X, LinkedIn, or Instagram. The submission with the highest genuine reach will win the social challenge.
+
+Submission Instructions
+Public GitHub repository
+
+Hosted Documentation
+
+Demo link, if available
+
+npm package link, if published
+
+Public social media post
+
+Evaluation Parameters
+Review the submission like a startup investment decision:
+
+If your own $500,000 were at stake, would you invest in this SDK and its builder? Why or why not?
+
+1. Agent Runtime (15 Marks)
+Original agent loop
+
+Multi-turn execution
+
+Tool-call handling
+
+Safe stopping conditions
+
+Clear final result
+
+2. Tools (10 Marks)
+Custom tool creation
+
+Input validation
+
+Async execution
+
+Typed results
+
+Error handling
+
+3. Handoffs (10 Marks)
+Working multi-agent delegation
+
+Correct context transfer
+
+Handoff-loop prevention
+
+Clear documentation
+
+4. Guardrails (10 Marks)
+Input or output validation
+
+Tool safety
+
+Controlled failures
+
+Approval support where applicable
+
+5. Memory and Sessions (10 Marks)
+Multi-turn state
+
+Persistent session support
+
+Clean storage abstraction
+
+Context management
+
+6. Structured Output and Streaming (10 Marks)
+Schema validation
+
+Typed output
+
+Invalid-output handling
+
+Useful runtime events
+
+7. Reliability (10 Marks)
+Retries
+
+Timeouts
+
+Clear errors
+
+Loop prevention
+
+Safe secret handling
+
+8. Tracing (5 Marks)
+Tool calls and handoffs visible
+
+Timing and errors recorded
+
+Useful debugging information
+
+9. Developer Experience (10 Marks)
+Clean API design
+
+Strong TypeScript support
+
+Sensible defaults
+
+Clear error messages
+
+Easy setup
+
+10. Documentation and Examples (10 Marks)
+Hosted documentation
+
+Working quick start
+
+At least two examples
+
+Clear API reference
+
+11. Product Thinking (10 Marks)
+Clear target user
+
+Strong differentiation
+
+Real problem being solved
+
+Believable product direction
+
+12. Demo and Pitch (10 Marks)
+Student appears in the video
+
+Product is demonstrated clearly
+
+Technical decisions are explained
+
+Pitch is convincing
