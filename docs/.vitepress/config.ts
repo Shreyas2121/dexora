@@ -21,6 +21,8 @@ export default defineConfig({
           { text: "Core contracts", link: "/CORE_CONTRACTS" },
           { text: "Typed tools", link: "/TOOLS" },
           { text: "Agents and handoffs", link: "/AGENTS_AND_HANDOFFS" },
+          { text: "Providers and testing", link: "/PROVIDERS_AND_TESTING" },
+          { text: "Runtime events", link: "/EVENTS" },
           { text: "Implementation plan", link: "/IMPLEMENTATION_PLAN" },
           { text: "Decision log", link: "/DECISIONS" },
         ],

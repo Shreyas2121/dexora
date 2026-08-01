@@ -24,8 +24,9 @@ features:
 
 ## Current status
 
-Dexora is in active development. The repository currently contains the approved product and
-architecture specifications plus the validated TypeScript project foundation.
+Dexora is in active development. The repository currently contains the validated TypeScript
+foundation, portable core contracts, typed tools and agents, provider and event contracts, and a
+deterministic offline test harness.
 
 Start with the [product specification](/PRODUCT_SPEC), then read the
 [architecture contract](/ARCHITECTURE) and [implementation plan](/IMPLEMENTATION_PLAN).

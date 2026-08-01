@@ -4,7 +4,7 @@
 
 Dexora is a planned open-source SDK for TypeScript teams that need tool-using, multi-agent workflows without outsourcing the core runtime to a large agent framework. It will provide an original agent loop, typed tools, handoffs, guardrails and approvals, persistent sessions, structured output, streaming events, provider fallback, and useful traces.
 
-This repository is under active implementation. The workspace, normalized core contracts, typed tools, and immutable agent configuration are implemented; the execution runtime and provider adapters remain on the roadmap.
+This repository is under active implementation. The workspace, normalized core contracts, typed tools, immutable agent configuration, portable provider/events contracts, and deterministic test harness are implemented; the execution runtime and real provider adapters remain on the roadmap.
 
 ## Why Dexora
 
@@ -56,6 +56,8 @@ Dexora uses one installation for the runtime and both provider adapters. Provide
 - [Core contracts](docs/CORE_CONTRACTS.md): JSON, messages, usage, environment injection, errors, and limits.
 - [Typed tools](docs/TOOLS.md): schema inference, execution context, risk, retries, and serialization.
 - [Agents and handoffs](docs/AGENTS_AND_HANDOFFS.md): immutable configuration, models, instructions, structured output, and lazy routing.
+- [Providers and testing](docs/PROVIDERS_AND_TESTING.md): portable adapter contracts, scripted responses, fake time, and deterministic IDs.
+- [Runtime events](docs/EVENTS.md): typed event families, payload narrowing, and ordering guarantees.
 - [Implementation plan](docs/IMPLEMENTATION_PLAN.md): ordered delivery phases and verification gates.
 - [Decision log](docs/DECISIONS.md): fixed choices and their rationale.
 - [Agent guide](AGENTS.md): repository rules for future coding agents.
@@ -73,7 +75,7 @@ Dexora uses one installation for the runtime and both provider adapters. Provide
 
 ## Project Status
 
-See `docs/IMPLEMENTATION_PLAN.md`. Phase 0 is complete and Phase 1 is active; implementation proceeds through the deterministic runtime before real provider adapters.
+See `docs/IMPLEMENTATION_PLAN.md`. The repository proceeds from portable contracts and deterministic testing into the minimal agent runtime before real provider adapters.
 
 ## License
 

@@ -60,6 +60,16 @@ Dexora exports production implementations:
 Runtime components should accept these interfaces rather than directly calling timers or UUID APIs
 when deterministic testing matters.
 
+The `dexora-agent-sdk/testing` subpath provides `FakeClock` and `SequenceIdGenerator` for offline,
+repeatable tests.
+
+## Providers and events
+
+The root package exports normalized provider requests, responses, chunks, capabilities, and the
+`ModelProvider` interface. It also exports the complete `RunEvent<TOutput>` discriminated union.
+These contracts contain no real-provider SDK types. See [Provider contracts and deterministic
+testing](/PROVIDERS_AND_TESTING) and [Runtime events](/EVENTS) for their full API and guarantees.
+
 ## Errors
 
 Every public runtime failure extends `DexoraError`, carries a stable `code`, and declares whether it
