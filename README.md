@@ -53,6 +53,7 @@ Dexora uses one installation for the runtime and both provider adapters. Provide
 
 - [Product specification](docs/PRODUCT_SPEC.md): audience, requirements, scope, and release acceptance.
 - [Architecture](docs/ARCHITECTURE.md): public contracts, runtime flow, reliability, and state model.
+- [Core contracts](docs/CORE_CONTRACTS.md): JSON, messages, usage, environment injection, errors, and limits.
 - [Implementation plan](docs/IMPLEMENTATION_PLAN.md): ordered delivery phases and verification gates.
 - [Decision log](docs/DECISIONS.md): fixed choices and their rationale.
 - [Agent guide](AGENTS.md): repository rules for future coding agents.

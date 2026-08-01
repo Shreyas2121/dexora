@@ -115,7 +115,7 @@ The MVP is distributed as one npm package, `dexora-agent-sdk`. Its portable runt
 | Structured-output repair attempts        |           2 |
 | Retained session messages                |          50 |
 
-All limits are configurable per runtime run. Values must be positive and validated before execution.
+All limits are configurable per runtime run and validated before execution. Provider retries and structured-output repair attempts may be zero to disable them; every other limit must be a positive integer.
 
 ## 5. Examples and Documentation
 

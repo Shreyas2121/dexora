@@ -12,9 +12,9 @@
 
 Only mark a phase `DONE` after its verification gate passes.
 
-## Phase 0 — Repository Foundation (`ACTIVE`)
+## Phase 0 — Repository Foundation (`DONE`)
 
-Local setup and the complete quality gate pass. The phase remains active until the workflow succeeds on GitHub for both supported Node.js versions.
+Local setup and the complete quality gate pass. GitHub Actions also succeeds on Node.js 22 and 24.
 
 Create the pnpm 11 workspace, the single SDK package manifest, TypeScript project configuration, Node 22+ engine requirement, root and subpath ESM exports, Vitest, linting, formatting, VitePress skeleton, MIT license, and CI workflow.
 
@@ -25,7 +25,7 @@ Acceptance:
 - CI runs on Node 22 and 24 without secrets.
 - Root, `/openai`, `/anthropic`, and `/testing` export and declaration conventions are fixed before runtime code spreads.
 
-## Phase 1 — Core Contracts and Test Harness (`PENDING`)
+## Phase 1 — Core Contracts and Test Harness (`ACTIVE`)
 
 Implement normalized messages, JSON values, agent configuration validation, tools, model-provider contracts, usage, limits, IDs/clock abstractions, event union, error taxonomy, and the scripted mock provider.
 
