@@ -19,6 +19,8 @@ export default defineConfig({
           { text: "Product specification", link: "/PRODUCT_SPEC" },
           { text: "Architecture", link: "/ARCHITECTURE" },
           { text: "Core contracts", link: "/CORE_CONTRACTS" },
+          { text: "Typed tools", link: "/TOOLS" },
+          { text: "Agents and handoffs", link: "/AGENTS_AND_HANDOFFS" },
           { text: "Implementation plan", link: "/IMPLEMENTATION_PLAN" },
           { text: "Decision log", link: "/DECISIONS" },
         ],
