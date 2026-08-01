@@ -29,6 +29,8 @@ Acceptance:
 
 Implement normalized messages, JSON values, agent configuration validation, tools, model-provider contracts, usage, limits, IDs/clock abstractions, event union, error taxonomy, and the scripted mock provider.
 
+Progress: normalized JSON/messages/usage/environment/errors/limits plus typed tools and immutable agent configuration are implemented. Provider contracts, events, deterministic IDs/clock, and the scripted provider remain.
+
 Acceptance:
 
 - Invalid names, duplicate tools/handoffs, malformed limits, and unsupported configuration fail early with stable errors.

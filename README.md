@@ -4,7 +4,7 @@
 
 Dexora is a planned open-source SDK for TypeScript teams that need tool-using, multi-agent workflows without outsourcing the core runtime to a large agent framework. It will provide an original agent loop, typed tools, handoffs, guardrails and approvals, persistent sessions, structured output, streaming events, provider fallback, and useful traces.
 
-This repository is currently in the **specification stage**. No SDK implementation has been written yet.
+This repository is under active implementation. The workspace, normalized core contracts, typed tools, and immutable agent configuration are implemented; the execution runtime and provider adapters remain on the roadmap.
 
 ## Why Dexora
 
@@ -45,7 +45,7 @@ const result = await runtime.run(agent, "Where is order A-42?");
 console.log(result.output);
 ```
 
-The snippet documents the intended API shape; it will become executable during the runtime phases.
+The `Agent` and `defineTool` portions are implemented. `DexoraRuntime` and provider execution shown here document the intended API shape and will become executable during later runtime phases.
 
 Dexora uses one installation for the runtime and both provider adapters. Provider-specific code remains isolated behind subpath imports, so changing providers does not change agent or tool APIs.
 
@@ -54,6 +54,8 @@ Dexora uses one installation for the runtime and both provider adapters. Provide
 - [Product specification](docs/PRODUCT_SPEC.md): audience, requirements, scope, and release acceptance.
 - [Architecture](docs/ARCHITECTURE.md): public contracts, runtime flow, reliability, and state model.
 - [Core contracts](docs/CORE_CONTRACTS.md): JSON, messages, usage, environment injection, errors, and limits.
+- [Typed tools](docs/TOOLS.md): schema inference, execution context, risk, retries, and serialization.
+- [Agents and handoffs](docs/AGENTS_AND_HANDOFFS.md): immutable configuration, models, instructions, structured output, and lazy routing.
 - [Implementation plan](docs/IMPLEMENTATION_PLAN.md): ordered delivery phases and verification gates.
 - [Decision log](docs/DECISIONS.md): fixed choices and their rationale.
 - [Agent guide](AGENTS.md): repository rules for future coding agents.
@@ -71,7 +73,7 @@ Dexora uses one installation for the runtime and both provider adapters. Provide
 
 ## Project Status
 
-See `docs/IMPLEMENTATION_PLAN.md`. Work should begin with workspace scaffolding and normalized core types, then proceed through the deterministic runtime before real provider adapters.
+See `docs/IMPLEMENTATION_PLAN.md`. Phase 0 is complete and Phase 1 is active; implementation proceeds through the deterministic runtime before real provider adapters.
 
 ## License
 

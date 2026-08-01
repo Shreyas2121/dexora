@@ -43,14 +43,14 @@ type ModelTarget = {
 type HandoffDefinition = {
   name: string;
   description: string;
-  resolve: () => Agent<any>;
+  resolve: () => Agent<unknown>;
 };
 
 type AgentConfig<TOutput = string> = {
   name: string;
   instructions: string | ((context: InstructionContext) => MaybePromise<string>);
   model: ModelTarget;
-  fallbacks?: ModelTarget[];
+  fallbacks?: readonly ModelTarget[];
   tools?: readonly AnyTool[];
   handoffs?: readonly HandoffDefinition[];
   inputGuardrails?: readonly InputGuardrail[];
