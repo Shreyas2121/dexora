@@ -25,11 +25,11 @@ Acceptance:
 - CI runs on Node 22 and 24 without secrets.
 - Root, `/openai`, `/anthropic`, and `/testing` export and declaration conventions are fixed before runtime code spreads.
 
-## Phase 1 — Core Contracts and Test Harness (`ACTIVE`)
+## Phase 1 — Core Contracts and Test Harness (`DONE`)
 
 Implement normalized messages, JSON values, agent configuration validation, tools, model-provider contracts, usage, limits, IDs/clock abstractions, event union, error taxonomy, and the scripted mock provider.
 
-Progress: normalized JSON/messages/usage/environment/errors/limits plus typed tools and immutable agent configuration are implemented. Provider contracts, events, deterministic IDs/clock, and the scripted provider remain.
+Normalized JSON/messages/usage/environment/errors/limits, typed tools, immutable agent configuration, provider and event contracts, deterministic IDs/clock, and the scripted provider are implemented. The shared provider contract suite, public declaration isolation audit, full repository gate, and documentation build pass.
 
 Acceptance:
 
